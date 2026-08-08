@@ -102,7 +102,7 @@ ORDER BY profit DESC;
 
 --Best Selling Brands by Quantity
 
-SELECT brand, COUNT(sold_quantity) AS items_sold
+SELECT brand, SUM(sold_quantity) AS items_sold
 FROM blinkit_sales
 GROUP BY brand
 ORDER BY items_sold DESC;
